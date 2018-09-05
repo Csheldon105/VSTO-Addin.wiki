@@ -1,10 +1,10 @@
 Welcome to the VSTO-Addin wiki!
 
-Idea is to create a validation app for Benchmarking which is needed to validate supplier data. App checks data for these requirements and has a reference column at the end of the sheet for validation error. i.e Validation column for these checks
+Idea is to create a validation app for Benchmarking which is needed to validate supplier data. The Application checks the data for these requirements and has a reference column at the end of the sheet for validation error. i.e Validation column for these checks
 
 Tests for each data field:
 
-* Trust Annual Spend: Negative Values Test / No data
+* Trust Annual Spend: Negative Values / No data
 * Trust UOP Price: Negative Values / No data
 * Trust Usage: Negative Values / Non Integer Usage / No data 
 * Trust UOM: Negative Values / Non Integer / No data
