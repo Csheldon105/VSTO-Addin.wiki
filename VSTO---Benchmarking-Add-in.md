@@ -15,4 +15,5 @@ Insert Column (Variance) Trust Calculated Spend - Trust Annual Spend
 If (Variance > 20)
 insert variance string "High Variance + Investigate"  
 
-> Validation error may be more than 1 at a time? Add validation string errors together and place into "Validation" Column
+Problem: Validation error may be more than 1 at a time? Add validation string errors together and place into "Validation" Column
+Solution: 
