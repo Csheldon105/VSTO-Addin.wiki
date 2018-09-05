@@ -9,11 +9,12 @@ Tests for each data field:
 * Trust Usage: Negative Values / Non Integer Usage / No data 
 * Trust UOM: Negative Values / Non Integer / No data
 
-**Idea** - Create Calculated Spend Column for Variance Check - provide string for outcome i.e High Variance 
-Insert Column (Trust Calculated Spend)  UOP Price * Trust Usage
-Insert Column (Variance) Trust Calculated Spend - Trust Annual Spend
+**Idea** - Create Calculated Spend Column for Variance Check - provide string for validation error i.e High Variance 
+Calculated Columns to be inserted to provide Variance check 
+Insert Column (Trust Calculated Spend) =  UOP Price * Trust Usage
+Insert Column (Variance) = Trust Calculated Spend - Trust Annual Spend
 If (Variance > 20)
-insert variance string "High Variance + Investigate"  
+insert variance error "High Variance, Investigate"  
 
 Problem: Validation error may be more than 1 at a time? Add validation string errors together and place into "Validation" Column
 Solution: 
